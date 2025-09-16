@@ -1,0 +1,3 @@
+This repo is a proof of concept for a collaborative travel planning app. A Django REST backend models trips, participants, events, expenses, and tasks, secured by token login with sample users. A React frontend lets friends
+create trips, invite others, plan itineraries, split costs, and assign responsibilities. For each destination, the backend infers the country, fetches local events from Ticketmaster and current weather from OpenWeather, and
+uses AI to summarize conditions, returning a single external-info payload.
